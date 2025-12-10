@@ -1,0 +1,115 @@
+{
+    "header": {
+      "home": "Inicio",
+      "history": "Historia",
+      "pricing": "Precios",
+      "contact": "Contacto"
+    },
+  
+    "hero": {
+      "welcome": "Bienvenido al Celler de Vins Joan Seijo",
+      "subtitle": "Descubre nuestros vinos de alta calidad"
+    },
+
+   "home": {
+  "featured_title": "Nuestra Selección Destacada",
+
+  "wine1_name": "Vino Tinto Reserva",
+  "wine1_desc": "Intenso, elegante y perfecto para carnes rojas.",
+
+  "wine2_name": "Vino Blanco Seco",
+  "wine2_desc": "Fresco y afrutado, ideal para mariscos.",
+
+  "wine3_name": "Vino Rosado Especial",
+  "wine3_desc": "Ligero y delicado para tardes de verano."
+},
+  
+    "history": {
+      "title": "Nuestra Historia",
+      "subtitle": "Descubre cómo nació nuestro Celler de Vins",
+      "section_title": "Historia del Celler de Vins Joan Seijo",
+  
+      "p1": "El Celler de Vins Joan Seijo nació hace más de un siglo, en un pequeño rincón del interior donde la tradición vinícola ha marcado el pulso de la vida durante generaciones. Su origen se remonta a 1912, cuando Joan Seijo, un joven campesino apasionado por la tierra y curioso por naturaleza, decidió transformar el viejo establo de su familia en un pequeño Celler...",
+      "p2": "Con el paso de los años, aquel pequeño Celler se convirtió en un punto de encuentro para agricultores y vecinos. Todos querían probar el vino oscuro, robusto y fragante que Joan elaboraba de manera artesanal. Su filosofía era simple: respetar el ritmo natural de la tierra.",
+      "p3": "Tras su fallecimiento, sus hijos ampliaron las instalaciones manteniendo intacto el espíritu original. Todavía hoy se conserva el viejo lagar de piedra donde Joan pisaba las primeras cosechas, y cada vendimia se honra su memoria con un pequeño ritual.",
+      "p4": "Aunque la tecnología ha evolucionado, seguimos fermentando lentamente, utilizando barricas de roble seleccionadas a mano y manteniendo parte del proceso manual, tal como hace cien años.",
+      "p5": "La Bodega Joan Seijo no solo elabora vino: cuenta una historia. Una historia de esfuerzo, raíces profundas y respeto por una tradición que ha perdurado por más de un siglo.",
+      "p6": "Quienes visitan nuestro Celler descubren no solo un espacio de producción, sino un refugio donde el tiempo parece detenerse entre el aroma a madera y las paredes antiguas que guardan el legado de Joan Seijo."
+    },
+  
+    "pricing_hero": {
+      "title": "Nuestra selección",
+      "subtitle": "Encuentra el vino perfecto para cada ocasión"
+    },
+  
+    "pricing": {
+      "title": "Selecciona tu comida y ocasión",
+      "filter_food": "Comida",
+      "filter_ocasion": "Ocasión",
+  
+      "food": {
+        "todos": "Todos",
+        "carne": "Carne",
+        "pescado": "Pescado",
+        "marisco": "Marisco",
+        "ensaladas": "Ensaladas",
+        "aperitivo": "Aperitivo",
+        "postre": "Postre"
+      },
+  
+      "ocasion": {
+        "todos": "Todas",
+        "almuerzo": "Almuerzo",
+        "cena": "Cena",
+        "tarde": "Tarde",
+        "especial": "Especial"
+      },
+  
+      "wines": {
+        "vino1": { "name": "Vino Tinto Reserva 1", "desc": "Cuerpo intenso, ideal para carnes y quesos fuertes." },
+        "vino2": { "name": "Vino Tinto Reserva 2", "desc": "Notas a madera y frutos rojos, perfecto para asados." },
+        "vino3": { "name": "Vino Blanco Seco 1", "desc": "Fresco y afrutado, ideal con pescados y mariscos." },
+        "vino4": { "name": "Vino Blanco Seco 2", "desc": "Ligero con un toque cítrico." },
+        "vino5": { "name": "Vino Rosado Especial 1", "desc": "Ligero y delicado, ideal para aperitivos." },
+        "vino6": { "name": "Vino Rosado Especial 2", "desc": "Refrescante y frutal, perfecto para verano." },
+        "vino7": { "name": "Vino Tinto Crianza 1", "desc": "Robusto y elegante, ideal para carnes y caza." },
+        "vino8": { "name": "Vino Tinto Crianza 2", "desc": "Notas a frutos maduros y madera, perfecto con queso." },
+        "vino9": { "name": "Vino Blanco Aromático 1", "desc": "Aromático y suave, perfecto para pescados." },
+        "vino10": { "name": "Vino Blanco Aromático 2", "desc": "Fresco y cítrico, ideal para mariscos." },
+        "vino11": { "name": "Vino Rosado Selección 1", "desc": "Dulce y suave, ideal para tardes de verano." },
+        "vino12": { "name": "Vino Rosado Selección 2", "desc": "Aromático y afrutado, ideal para comidas ligeras." },
+        "vino13": { "name": "Vino Tinto Gran Reserva 1", "desc": "Complejo y elegante, perfecto para carnes a la brasa." },
+        "vino14": { "name": "Vino Tinto Gran Reserva 2", "desc": "Aromas intensos ideal para quesos fuertes." },
+        "vino15": { "name": "Vino Blanco Dulce 1", "desc": "Dulce y aromático, ideal con postres." },
+        "vino16": { "name": "Vino Blanco Dulce 2", "desc": "Perfecto para ocasiones especiales." },
+        "vino17": { "name": "Vino Rosado Premium 1", "desc": "Refrescante y elegante." },
+        "vino18": { "name": "Vino Rosado Premium 2", "desc": "Aromático y suave." },
+        "vino19": { "name": "Vino Tinto Especial 1", "desc": "Intenso y elegante." },
+        "vino20": { "name": "Vino Tinto Especial 2", "desc": "Perfecto para platos de caza." }
+      }
+    },
+  
+    "contact": {
+  "hero_title": "Contacto",
+  "hero_subtitle": "Estamos aquí para ayudarte",
+  "section_title": "Ponte en contacto con nosotros",
+  "section_subtitle": "¿Tienes dudas sobre nuestros vinos o deseas más información? Escríbenos y te responderemos encantados.",
+  "name": "Nombre",
+  "email": "Correo electrónico",
+  "message": "Mensaje",
+  "send": "Enviar mensaje",
+  "success": "¡Gracias! Tu mensaje ha sido enviado correctamente."
+},
+  
+    "footer": {
+      "rights": "Todos los derechos reservados"
+    },
+
+  "cookies": {
+    "message": "Utilizamos cookies para mejorar tu experiencia.",
+    "accept": "Aceptar",
+    "reject": "Rechazar"
+  }
+
+  }
+  

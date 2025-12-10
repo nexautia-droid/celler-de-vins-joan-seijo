@@ -1,0 +1,115 @@
+{
+    "header": {
+      "home": "Inici",
+      "history": "Història",
+      "pricing": "Preus",
+      "contact": "Contacte"
+    },
+  
+    "hero": {
+      "welcome": "Benvingut al Celler de Vins Joan Seijo",
+      "subtitle": "Descobreix els nostres vins de gran qualitat"
+    },
+  
+    "home": {
+  "featured_title": "La nostra Selecció Destacada",
+
+  "wine1_name": "Vi Negre Reserva",
+  "wine1_desc": "Intens, elegant i perfecte per a carns vermelles.",
+
+  "wine2_name": "Vi Blanc Sec",
+  "wine2_desc": "Fresc i afruitat, ideal per a marisc.",
+
+  "wine3_name": "Vi Rosat Especial",
+  "wine3_desc": "Lleuger i delicat per a tardes d'estiu."
+},
+
+    "history": {
+      "title": "La nostra Història",
+      "subtitle": "Descobreix com va néixer el nostre Celler de Vins",
+      "section_title": "Història del Celler de Vins Joan Seijo",
+  
+      "p1": "El Celler de Vins Joan Seijo va néixer fa més d'un segle, en un petit racó de l'interior on la tradició vinícola ha marcat el ritme de la vida durant generacions. El seu origen es remunta a 1912, quan Joan Seijo, un jove pagès apassionat per la terra i curiós per naturalesa, va decidir transformar l'antic estable de la seva família en un petit celler...",
+      "p2": "Amb el pas dels anys, aquell petit celler es va convertir en un punt de trobada per a agricultors i veïns. Tots volien tastar el vi fosc, robust i fragant que en Joan elaborava de manera artesanal. La seva filosofia era simple: respectar el ritme natural de la terra.",
+      "p3": "Després de la seva mort, els seus fills van ampliar les instal·lacions mantenint intacte l'esperit original. Encara avui es conserva el vell trull de pedra on en Joan trepitjava les primeres collites, i cada verema es ret un petit homenatge a la seva memòria.",
+      "p4": "Tot i que la tecnologia ha evolucionat, continuem fermentant lentament, utilitzant bótes de roure seleccionades a mà i mantenint part del procés manual, tal com es feia fa cent anys.",
+      "p5": "El Celler Joan Seijo no només elabora vi: explica una història. Una història d'esforç, arrels profundes i respecte per una tradició que ha perdurat durant més d'un segle.",
+      "p6": "Els qui visiten el nostre celler descobreixen no només un espai de producció, sinó un refugi on el temps sembla aturar-se entre l'aroma de fusta i les parets antigues que guarden el llegat d'en Joan Seijo."
+    },
+  
+    "pricing_hero": {
+      "title": "La nostra selecció",
+      "subtitle": "Troba el vi perfecte per a cada ocasió"
+    },
+  
+    "pricing": {
+      "title": "Selecciona el teu menjar i ocasió",
+      "filter_food": "Menjar",
+      "filter_ocasion": "Ocasió",
+  
+      "food": {
+        "todos": "Tots",
+        "carne": "Carn",
+        "pescado": "Peix",
+        "marisco": "Marisc",
+        "ensaladas": "Amanides",
+        "aperitivo": "Aperitiu",
+        "postre": "Postres"
+      },
+  
+      "ocasion": {
+        "todos": "Totes",
+        "almuerzo": "Dinar",
+        "cena": "Sopar",
+        "tarde": "Tarda",
+        "especial": "Especial"
+      },
+  
+      "wines": {
+        "vino1": { "name": "Vi Negre Reserva 1", "desc": "Cos intens, ideal per a carns i formatges forts." },
+        "vino2": { "name": "Vi Negre Reserva 2", "desc": "Notes de fusta i fruits vermells, perfecte per a rostits." },
+        "vino3": { "name": "Vi Blanc Sec 1", "desc": "Fresc i afruitat, ideal amb peix i marisc." },
+        "vino4": { "name": "Vi Blanc Sec 2", "desc": "Lleuger amb un toc cítric." },
+        "vino5": { "name": "Vi Rosat Especial 1", "desc": "Lleuger i delicat, ideal per a aperitius i tardes d’estiu." },
+        "vino6": { "name": "Vi Rosat Especial 2", "desc": "Refrescant i afruitat, perfecte per a l’estiu." },
+        "vino7": { "name": "Vi Negre Criança 1", "desc": "Robust i elegant, ideal per a carns vermelles i caça." },
+        "vino8": { "name": "Vi Negre Criança 2", "desc": "Notes de fruita madura i fusta, excel·lent amb formatges curats." },
+        "vino9": { "name": "Vi Blanc Aromàtic 1", "desc": "Aromàtic i suau, perfecte per a peixos al forn." },
+        "vino10": { "name": "Vi Blanc Aromàtic 2", "desc": "Fresc amb notes cítriques, ideal per a marisc." },
+        "vino11": { "name": "Vi Rosat Selecció 1", "desc": "Dolç i suau, ideal per a tardes d’estiu." },
+        "vino12": { "name": "Vi Rosat Selecció 2", "desc": "Lleuger i afruitat, ideal per a menjars lleugers." },
+        "vino13": { "name": "Vi Negre Gran Reserva 1", "desc": "Complex i elegant, perfecte per a carns a la brasa." },
+        "vino14": { "name": "Vi Negre Gran Reserva 2", "desc": "Aromes intensos, ideal per a formatges forts." },
+        "vino15": { "name": "Vi Blanc Dolç 1", "desc": "Dolç i aromàtic, ideal amb postres i fruites." },
+        "vino16": { "name": "Vi Blanc Dolç 2", "desc": "Perfecte per a postres i ocasions especials." },
+        "vino17": { "name": "Vi Rosat Premium 1", "desc": "Refrescant i elegant, ideal per a moments de relax." },
+        "vino18": { "name": "Vi Rosat Premium 2", "desc": "Suau, afruitat i delicat." },
+        "vino19": { "name": "Vi Negre Especial 1", "desc": "Intens i elegant, per a sopars especials." },
+        "vino20": { "name": "Vi Negre Especial 2", "desc": "Perfecte per a plats de caça i ocasions destacades." }
+      }
+    },
+  
+    "contact": {
+  "hero_title": "Contacte",
+  "hero_subtitle": "Som aquí per ajudar-te",
+  "section_title": "Posa't en contacte amb nosaltres",
+  "section_subtitle": "Tens dubtes sobre els nostres vins o vols més informació? Escriu-nos i et respondrem encantats.",
+  "name": "Nom",
+  "email": "Correu electrònic",
+  "message": "Missatge",
+  "send": "Enviar missatge",
+  "success": "Gràcies! El teu missatge ha estat enviat correctament."
+},
+  
+    "footer": {
+      "rights": "Tots els drets reservats"
+    },
+
+  "cookies": {
+    "message": "Utilitzem galetes per millorar la teva experiència.",
+    "accept": "Acceptar",
+    "reject": "Rebutjar"
+  }
+
+  }
+  
